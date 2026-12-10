@@ -1,1 +1,131 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VORTEX</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#050914;color:#fff;font-family:Arial,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(white 1px,transparent 1px);background-size:45px 45px;opacity:.35}
+.sidebar{position:fixed;top:0;left:0;width:210px;height:100vh;background:#080f20eF;border-right:1px solid #26334c;padding:28px 18px;z-index:2}
+.logo{font-size:27px;font-weight:900;letter-spacing:5px;margin:8px 10px 45px}
+.nav{display:block;width:100%;padding:14px;margin:7px 0;text-align:left;background:transparent;border:0;color:#aebbd1;border-radius:9px;font-size:16px;cursor:pointer}
+.nav.active,.nav:hover{background:#172642;color:white}
+main{margin-left:210px;padding:45px;position:relative;z-index:1}
+h1{font-size:48px;letter-spacing:9px;margin:5px 0}
+.subtitle{color:#9aa9c2;margin-bottom:35px}
+.page{display:none}.page.active{display:block}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.game{background:#101c32;border:1px solid #293b59;border-radius:13px;padding:23px 15px;min-height:95px;color:white;text-decoration:none;font-size:17px;font-weight:bold;transition:.2s}
+.game:hover{transform:translateY(-4px);background:#1a2c4b;border-color:#8aa9ff}
+h2{letter-spacing:2px}
+.panel{background:#101c32;border:1px solid #293b59;padding:20px;border-radius:12px;margin:15px 0}
+select{padding:10px;background:#172642;color:white;border:1px solid #52627e;border-radius:7px}
+@media(max-width:650px){.sidebar{width:68px;padding:20px 7px}.logo{font-size:13px;letter-spacing:0;margin:8px 0 35px}.nav{font-size:11px;padding:12px 4px;text-align:center}main{margin-left:68px;padding:25px 14px}h1{font-size:34px}.games{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+<div class="logo">VORTEX</div>
+<button class="nav active" onclick="showPage('home',this)">Home</button>
+<button class="nav" onclick="showPage('games',this)">Games</button>
+<button class="nav" onclick="showPage('customize',this)">Customize</button>
+<button class="nav" onclick="showPage('settings',this)">Settings</button>
+</aside>
+<main>
+<section id="home" class="page active">
+<h1>VORTEX</h1>
+<p class="subtitle">YOUR NEXT GAME STARTS HERE</p>
+<div class="panel">Welcome to VORTEX. Pick a game and have fun.</div>
+<h2>FEATURED GAMES</h2>
+<div class="games">
+<a class="game" href="https://www.crazygames.com/game/slope" target="_blank">Slope</a>
+<a class="game" href="https://1v1.lol/" target="_blank">1v1.LOL</a>
+<a class="game" href="https://cookieclicker.com/" target="_blank">Cookie Clicker</a>
+<a class="game" href="https://slither.io/" target="_blank">Slither.io</a>
+</div>
+</section>
+<section id="games" class="page">
+<h2>ALL GAMES</h2>
+<p class="subtitle">Choose a game to open its official or browser-playable page.</p>
+<div class="games">
+<a class="game" href="https://www.crazygames.com/game/vex-7" target="_blank">Vex</a>
+<a class="game" href="https://1v1.lol/" target="_blank">1v1.LOL</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Backrooms Games</a>
+<a class="game" href="https://www.angrybirds.com/" target="_blank">Angry Birds</a>
+<a class="game" href="https://www.crazygames.com/t/basketball" target="_blank">Basketball Games</a>
+<a class="game" href="https://www.crazygames.com/game/basketball-stars" target="_blank">Basketball Stars</a>
+<a class="game" href="https://cookieclicker.com/" target="_blank">Cookie Clicker</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Granny</a>
+<a class="game" href="https://www.crazygames.com/t/driving" target="_blank">Drift / Racing</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Jelly Drift</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Supreme Duelist</a>
+<a class="game" href="https://www.crazygames.com/t/sports" target="_blank">Dribble Stars</a>
+<a class="game" href="https://www.crazygames.com/game/crossy-road" target="_blank">Crossy Road</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Bottle Jump</a>
+<a class="game" href="https://www.crazygames.com/t/geometry" target="_blank">Geometry Dash</a>
+<a class="game" href="https://www.scottgames.com/" target="_blank">FNAF</a>
+<a class="game" href="https://www.coolmathgames.com/0-run-3" target="_blank">Run 1, 2 & 3</a>
+<a class="game" href="https://www.crazygames.com/game/slope" target="_blank">Slope</a>
+<a class="game" href="https://www.minecraft.net/" target="_blank">Minecraft Java</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Flip Master</a>
+<a class="game" href="https://slither.io/" target="_blank">Slither.io</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Duel Jump</a>
+<a class="game" href="https://www.newgrounds.com/portal/view/770371" target="_blank">Friday Night Funkin'</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">FNF Neo</a>
+<a class="game" href="https://www.roblox.com/" target="_blank">Steal a Brainrot</a>
+<a class="game" href="https://www.nick.com/" target="_blank">SpongeBob Games</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Getting Over It</a>
+<a class="game" href="https://www.crazygames.com/t/football" target="_blank">Soccer Games</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Going Balls</a>
+<a class="game" href="https://www.gorillatagvr.com/" target="_blank">Gorilla Tag</a>
+<a class="game" href="https://www.ea.com/games/ea-sports-fc" target="_blank">FIFA / EA SPORTS FC</a>
+<a class="game" href="https://www.crazygames.com/" target="_blank">Exit Path</a>
+<a class="game" href="https://www.nintendo.com/" target="_blank">Zelda</a>
+</div>
+</section>
+<section id="customize" class="page">
+<h2>CUSTOMIZE VORTEX</h2>
+<div class="panel">
+<p>Choose your theme</p>
+<select id="theme" onchange="changeTheme()">
+<option value="#050914">Starry Night</option>
+<option value="#100b20">Purple Galaxy</option>
+<option value="#071b20">Deep Ocean</option>
+<option value="#17100b">Dark Ember</option>
+<option value="#101010">Midnight</option>
+<option value="#09152b">Blue Neon</option>
+<option value="#1a1020">Cosmic Violet</option>
+<option value="#171a0b">Forest Night</option>
+<option value="#20101a">Crimson Night</option>
+</select>
+<p>Choose font</p>
+<select onchange="document.body.style.fontFamily=this.value">
+<option value="Arial">Arial</option>
+<option value="Verdana">Verdana</option>
+<option value="Georgia">Georgia</option>
+<option value="Trebuchet MS">Trebuchet</option>
+<option value="monospace">Monospace</option>
+</select>
+</div>
+</section>
+<section id="settings" class="page">
+<h2>SETTINGS</h2>
+<div class="panel">VORTEX website settings</div>
+<div class="panel">Version 1.0</div>
+</section>
+</main>
+<script>
+function showPage(id,button){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('.nav').forEach(b=>b.classList.remove('active'));
+button.classList.add('active');
+}
+function changeTheme(){
+document.body.style.background=document.getElementById('theme').value;
+}
+</script>
+</body>
+</html>
